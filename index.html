@@ -1,0 +1,2017 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nandan Sproutlane Fund I — Backing Capital-Efficient Emerging Growth Enterprises</title>
+  <meta name="description" content="Nandan Sproutlane Fund I is a SEBI-registered Category II AIF targeting INR 200 Cr, investing in high-growth ventures and IPO-bound enterprises across India's strongest growth themes.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,300..700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --teal-deep: #2d4a4a;
+      --teal-dark: #345555;
+      --teal-mid: #4a7c7c;
+      --teal-accent: #5a9e9e;
+      --teal-light: #7bbcb4;
+      --cream: #f0e8dc;
+      --cream-light: #f7f2eb;
+      --warm-beige: #d4c4b0;
+      --warm-tan: #c8b8a4;
+      --text-dark: #1a2f2f;
+      --text-mid: #3d5c5c;
+      --text-light: #e8ddd0;
+      --white: #ffffff;
+      --shadow-sm: 0 2px 8px rgba(45,74,74,0.08);
+      --shadow-md: 0 8px 32px rgba(45,74,74,0.12);
+      --shadow-lg: 0 16px 64px rgba(45,74,74,0.16);
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      color: var(--text-dark);
+      background: var(--cream-light);
+      line-height: 1.6;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ===== UTILITY ===== */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); border: 0;
+    }
+
+    /* ===== ANIMATIONS ===== */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideInLeft {
+      from { opacity: 0; transform: translateX(-60px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    @keyframes scaleIn {
+      from { opacity: 0; transform: scale(0.9); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      background: rgba(45, 74, 74, 0.95);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(123, 188, 180, 0.15);
+      transition: all 0.4s ease;
+    }
+
+    nav.scrolled {
+      background: rgba(45, 74, 74, 0.98);
+      box-shadow: 0 4px 24px rgba(0,0,0,0.15);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 72px;
+    }
+
+    .nav-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--cream);
+    }
+
+    .nav-logo svg {
+      width: 36px;
+      height: 36px;
+    }
+
+    .nav-logo-text {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.2rem;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--cream);
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 400;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: all 0.3s ease;
+      opacity: 0.8;
+      letter-spacing: 0.02em;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      opacity: 1;
+      background: rgba(123, 188, 180, 0.15);
+    }
+
+    .nav-cta {
+      background: var(--teal-accent) !important;
+      opacity: 1 !important;
+      font-weight: 500 !important;
+      color: var(--white) !important;
+    }
+
+    .nav-cta:hover {
+      background: var(--teal-light) !important;
+    }
+
+    .hamburger {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      padding: 0.5rem;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--cream);
+      margin: 5px 0;
+      transition: all 0.3s ease;
+    }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      background: linear-gradient(145deg, var(--teal-deep) 0%, #2a4545 40%, #305050 70%, var(--teal-dark) 100%);
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -20%; right: -10%;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(123,188,180,0.08) 0%, transparent 70%);
+      border-radius: 50%;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%; left: -15%;
+      width: 900px; height: 900px;
+      background: radial-gradient(circle, rgba(212,196,176,0.05) 0%, transparent 60%);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 8rem 2rem 6rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: center;
+    }
+
+    .hero-left h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2.8rem, 5vw, 4.2rem);
+      color: var(--cream);
+      line-height: 1.1;
+      margin-bottom: 1.5rem;
+      animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+    }
+
+    .hero-left h1 span {
+      display: block;
+      color: var(--teal-light);
+    }
+
+    .hero-tagline {
+      font-size: 1.15rem;
+      color: var(--warm-beige);
+      max-width: 520px;
+      line-height: 1.7;
+      margin-bottom: 2.5rem;
+      animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.4s both;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1.25rem;
+      background: rgba(123, 188, 180, 0.12);
+      border: 1px solid rgba(123, 188, 180, 0.25);
+      border-radius: 100px;
+      font-size: 0.8rem;
+      color: var(--teal-light);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      font-weight: 500;
+      margin-bottom: 2rem;
+      animation: fadeIn 1s ease 0.1s both;
+    }
+
+    .hero-badge::before {
+      content: '';
+      width: 8px; height: 8px;
+      background: var(--teal-light);
+      border-radius: 50%;
+    }
+
+    .hero-right {
+      animation: fadeIn 1.2s ease 0.6s both;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+    }
+
+    .stat-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(123, 188, 180, 0.12);
+      border-radius: 16px;
+      padding: 2rem 1.5rem;
+      backdrop-filter: blur(10px);
+      transition: all 0.4s ease;
+    }
+
+    .stat-card:hover {
+      border-color: rgba(123, 188, 180, 0.3);
+      background: rgba(255,255,255,0.07);
+      transform: translateY(-4px);
+    }
+
+    .stat-value {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.2rem;
+      color: var(--cream);
+      margin-bottom: 0.5rem;
+    }
+
+    .stat-label {
+      font-size: 0.85rem;
+      color: var(--warm-beige);
+      opacity: 0.8;
+      letter-spacing: 0.03em;
+    }
+
+    .hero-ctas {
+      display: flex;
+      gap: 1rem;
+      animation: fadeUp 1s cubic-bezier(0.22, 1, 0.36, 1) 0.6s both;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.9rem 2rem;
+      background: var(--teal-accent);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-family: inherit;
+    }
+
+    .btn-primary:hover { background: var(--teal-light); transform: translateY(-2px); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.9rem 2rem;
+      background: transparent;
+      color: var(--cream);
+      border: 1px solid rgba(123,188,180,0.35);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      font-family: inherit;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--teal-light);
+      background: rgba(123,188,180,0.1);
+    }
+
+    /* ===== SECTION COMMON ===== */
+    section {
+      padding: 7rem 0;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal-accent);
+      margin-bottom: 1rem;
+    }
+
+    .section-label::before {
+      content: '';
+      width: 32px; height: 2px;
+      background: var(--teal-accent);
+    }
+
+    .section-title {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 3.5vw, 2.8rem);
+      color: var(--text-dark);
+      line-height: 1.15;
+      margin-bottom: 1.25rem;
+    }
+
+    .section-title.light { color: var(--cream); }
+
+    .section-subtitle {
+      font-size: 1.1rem;
+      color: var(--text-mid);
+      max-width: 640px;
+      line-height: 1.7;
+    }
+
+    .section-subtitle.light { color: var(--warm-beige); }
+
+    /* ===== OPPORTUNITY / MACRO ===== */
+    #opportunity {
+      background: var(--cream-light);
+    }
+
+    .macro-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-top: 3.5rem;
+    }
+
+    .macro-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 2.25rem;
+      border: 1px solid rgba(45,74,74,0.06);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .macro-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--teal-accent), var(--teal-light));
+      opacity: 0;
+      transition: opacity 0.4s ease;
+    }
+
+    .macro-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .macro-card:hover::before { opacity: 1; }
+
+    .macro-icon {
+      width: 48px; height: 48px;
+      background: linear-gradient(135deg, var(--teal-deep), var(--teal-mid));
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 1.25rem;
+      color: var(--cream);
+      font-size: 1.2rem;
+    }
+
+    .macro-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.15rem;
+      color: var(--text-dark);
+      margin-bottom: 0.75rem;
+    }
+
+    .macro-card p {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.65;
+    }
+
+    .macro-stat {
+      display: inline-block;
+      font-weight: 600;
+      color: var(--teal-deep);
+    }
+
+    /* ===== THESIS (dark section) ===== */
+    #thesis {
+      background: linear-gradient(160deg, var(--teal-deep) 0%, #2a4545 100%);
+      color: var(--cream);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #thesis::before {
+      content: '';
+      position: absolute;
+      top: -50%; right: -20%;
+      width: 800px; height: 800px;
+      background: radial-gradient(circle, rgba(123,188,180,0.06) 0%, transparent 60%);
+      border-radius: 50%;
+    }
+
+    .thesis-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .thesis-visual {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 80px 1fr;
+      gap: 0;
+      align-items: stretch;
+    }
+
+    .engine-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(123,188,180,0.15);
+      border-radius: 20px;
+      padding: 2.5rem;
+      transition: all 0.4s ease;
+    }
+
+    .engine-card:hover {
+      border-color: rgba(123,188,180,0.35);
+      background: rgba(255,255,255,0.07);
+    }
+
+    .engine-tag {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--teal-light);
+      margin-bottom: 1rem;
+    }
+
+    .engine-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.5rem;
+      color: var(--cream);
+      margin-bottom: 1.25rem;
+    }
+
+    .engine-card ul {
+      list-style: none;
+    }
+
+    .engine-card li {
+      font-size: 0.92rem;
+      color: var(--warm-beige);
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(123,188,180,0.08);
+      padding-left: 1.25rem;
+      position: relative;
+    }
+
+    .engine-card li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--teal-light);
+      font-size: 0.85rem;
+    }
+
+    .engine-card li:last-child { border-bottom: none; }
+
+    .thesis-connector {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .thesis-connector-line {
+      width: 2px;
+      height: 80%;
+      background: linear-gradient(180deg, transparent, var(--teal-accent), transparent);
+      position: relative;
+    }
+
+    .thesis-connector-dot {
+      width: 40px; height: 40px;
+      background: var(--teal-accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    /* ===== PORTFOLIO CONSTRUCTION ===== */
+    #portfolio {
+      background: var(--white);
+    }
+
+    .portfolio-table {
+      margin-top: 3rem;
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(45,74,74,0.08);
+    }
+
+    .portfolio-table th {
+      background: var(--teal-deep);
+      color: var(--cream);
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      padding: 1.1rem 1.5rem;
+      text-align: left;
+    }
+
+    .portfolio-table td {
+      padding: 1rem 1.5rem;
+      font-size: 0.95rem;
+      border-bottom: 1px solid rgba(45,74,74,0.06);
+      color: var(--text-dark);
+    }
+
+    .portfolio-table tr:last-child td { border-bottom: none; }
+
+    .portfolio-table tbody tr:hover {
+      background: rgba(123,188,180,0.04);
+    }
+
+    .portfolio-table .row-label {
+      font-weight: 600;
+      color: var(--teal-deep);
+      min-width: 160px;
+    }
+
+    /* ===== EXECUTION ===== */
+    #execution {
+      background: var(--cream-light);
+    }
+
+    .process-steps {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 0;
+      position: relative;
+    }
+
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      top: 36px;
+      left: 10%;
+      right: 10%;
+      height: 2px;
+      background: linear-gradient(90deg, var(--teal-accent), var(--teal-light), var(--warm-beige));
+    }
+
+    .step {
+      text-align: center;
+      position: relative;
+      padding: 0 0.75rem;
+    }
+
+    .step-number {
+      width: 72px; height: 72px;
+      background: var(--white);
+      border: 2px solid var(--teal-accent);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.25rem;
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.25rem;
+      color: var(--teal-deep);
+      position: relative;
+      z-index: 2;
+      transition: all 0.3s ease;
+    }
+
+    .step:hover .step-number {
+      background: var(--teal-deep);
+      color: var(--cream);
+      transform: scale(1.1);
+    }
+
+    .step h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1rem;
+      color: var(--text-dark);
+      margin-bottom: 0.6rem;
+    }
+
+    .step p {
+      font-size: 0.82rem;
+      color: var(--text-mid);
+      line-height: 1.55;
+    }
+
+    /* ===== VALUE CREATION ===== */
+    #value {
+      background: linear-gradient(160deg, var(--teal-deep) 0%, #2a4545 100%);
+      color: var(--cream);
+    }
+
+    .value-grid {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .value-card {
+      background: rgba(255,255,255,0.04);
+      border: 1px solid rgba(123,188,180,0.12);
+      border-radius: 16px;
+      padding: 2rem;
+      transition: all 0.4s ease;
+    }
+
+    .value-card:hover {
+      border-color: rgba(123,188,180,0.3);
+      background: rgba(255,255,255,0.07);
+      transform: translateY(-4px);
+    }
+
+    .value-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.05rem;
+      color: var(--cream);
+      margin-bottom: 0.6rem;
+    }
+
+    .value-card p {
+      font-size: 0.88rem;
+      color: var(--warm-beige);
+      line-height: 1.6;
+    }
+
+    .value-section-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--teal-light);
+      margin-bottom: 1.5rem;
+      grid-column: 1 / -1;
+    }
+
+    /* ===== EXITS ===== */
+    #exits {
+      background: var(--white);
+    }
+
+    .exits-grid {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+    }
+
+    .exit-card {
+      background: var(--cream-light);
+      border-radius: 16px;
+      padding: 2.5rem;
+      border: 1px solid rgba(45,74,74,0.06);
+      transition: all 0.4s ease;
+    }
+
+    .exit-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .exit-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.3rem;
+      color: var(--teal-deep);
+      margin-bottom: 0.75rem;
+    }
+
+    .exit-card p {
+      font-size: 0.95rem;
+      color: var(--text-mid);
+      line-height: 1.65;
+    }
+
+    /* ===== TEAM ===== */
+    #team {
+      background: var(--cream-light);
+    }
+
+    .team-grid {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 1.5rem;
+    }
+
+    .team-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(45,74,74,0.06);
+      transition: all 0.4s ease;
+      cursor: default;
+    }
+
+    .team-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .team-photo {
+      width: 100%;
+      aspect-ratio: 1;
+      background: linear-gradient(135deg, var(--teal-deep), var(--teal-mid));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .team-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+    .team-photo-placeholder {
+      font-family: 'DM Serif Display', serif;
+      font-size: 2.5rem;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* If you add real photos, use:
+       .team-photo img { width: 100%; height: 100%; object-fit: cover; } */
+
+    .team-info {
+      padding: 1.25rem;
+    }
+
+    .team-name {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.15rem;
+      color: var(--text-dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .team-superpower {
+      font-size: 0.78rem;
+      color: var(--teal-accent);
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 0.6rem;
+      line-height: 1.4;
+    }
+
+    .team-role {
+      font-size: 0.78rem;
+      color: var(--text-mid);
+      line-height: 1.4;
+      margin-bottom: 0.75rem;
+    }
+
+    .team-expand-btn {
+      background: none;
+      border: none;
+      color: var(--teal-accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 0;
+      font-family: inherit;
+      transition: color 0.3s ease;
+    }
+
+    .team-expand-btn:hover { color: var(--teal-deep); }
+
+    /* Team Modal */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(26, 47, 47, 0.7);
+      backdrop-filter: blur(8px);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    .modal-overlay.active { display: flex; }
+
+    .modal {
+      background: var(--white);
+      border-radius: 20px;
+      max-width: 640px;
+      width: 100%;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 3rem;
+      position: relative;
+      animation: scaleIn 0.3s ease;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.25rem; right: 1.25rem;
+      width: 36px; height: 36px;
+      background: var(--cream-light);
+      border: none;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-dark);
+      transition: all 0.3s ease;
+    }
+
+    .modal-close:hover { background: var(--cream); }
+
+    .modal h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.6rem;
+      color: var(--text-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .modal .modal-title-line {
+      font-size: 0.85rem;
+      color: var(--teal-accent);
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      line-height: 1.5;
+    }
+
+    .modal ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .modal li {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      padding: 0.6rem 0;
+      border-bottom: 1px solid rgba(45,74,74,0.06);
+      padding-left: 1.25rem;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .modal li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--teal-accent);
+    }
+
+    .modal li:last-child { border-bottom: none; }
+
+    /* ===== WHY US ===== */
+    #why {
+      background: var(--white);
+    }
+
+    .why-grid {
+      margin-top: 3.5rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.5rem;
+    }
+
+    .why-card {
+      background: var(--cream-light);
+      border-radius: 16px;
+      padding: 2rem;
+      border: 1px solid rgba(45,74,74,0.04);
+      transition: all 0.4s ease;
+    }
+
+    .why-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .why-card h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.1rem;
+      color: var(--teal-deep);
+      margin-bottom: 0.5rem;
+    }
+
+    .why-card p {
+      font-size: 0.92rem;
+      color: var(--text-mid);
+      line-height: 1.6;
+    }
+
+    /* ===== FUND TERMS ===== */
+    #terms {
+      background: var(--cream-light);
+    }
+
+    .terms-grid {
+      margin-top: 3rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 0;
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid rgba(45,74,74,0.06);
+    }
+
+    .term-item {
+      padding: 1.35rem 2rem;
+      border-bottom: 1px solid rgba(45,74,74,0.06);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+    }
+
+    .term-item:nth-child(odd) {
+      border-right: 1px solid rgba(45,74,74,0.06);
+    }
+
+    .term-label {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--teal-accent);
+    }
+
+    .term-value {
+      font-size: 1rem;
+      color: var(--text-dark);
+      font-weight: 500;
+    }
+
+    /* ===== CONTACT / LP FORM ===== */
+    #contact {
+      background: linear-gradient(160deg, var(--teal-deep) 0%, #2a4545 100%);
+      color: var(--cream);
+      position: relative;
+      overflow: hidden;
+    }
+
+    #contact::before {
+      content: '';
+      position: absolute;
+      bottom: -40%; right: -20%;
+      width: 700px; height: 700px;
+      background: radial-gradient(circle, rgba(123,188,180,0.06) 0%, transparent 60%);
+      border-radius: 50%;
+    }
+
+    .contact-grid {
+      position: relative;
+      z-index: 2;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      margin-top: 3rem;
+    }
+
+    .contact-info h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.3rem;
+      color: var(--cream);
+      margin-bottom: 1rem;
+    }
+
+    .contact-detail {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .contact-detail-icon {
+      width: 40px; height: 40px;
+      min-width: 40px;
+      background: rgba(123,188,180,0.12);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--teal-light);
+      font-size: 0.9rem;
+    }
+
+    .contact-detail-text {
+      font-size: 0.95rem;
+      color: var(--warm-beige);
+      line-height: 1.5;
+    }
+
+    .contact-detail-text strong {
+      display: block;
+      color: var(--cream);
+      font-weight: 600;
+      margin-bottom: 0.15rem;
+    }
+
+    .lp-form {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(123,188,180,0.15);
+      border-radius: 20px;
+      padding: 2.5rem;
+    }
+
+    .lp-form h3 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.2rem;
+      color: var(--cream);
+      margin-bottom: 0.4rem;
+    }
+
+    .lp-form .form-sub {
+      font-size: 0.85rem;
+      color: var(--warm-beige);
+      margin-bottom: 1.75rem;
+      opacity: 0.8;
+    }
+
+    .form-group {
+      margin-bottom: 1.25rem;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--cream);
+      margin-bottom: 0.4rem;
+      letter-spacing: 0.02em;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 0.75rem 1rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(123,188,180,0.2);
+      border-radius: 8px;
+      color: var(--cream);
+      font-size: 0.92rem;
+      font-family: inherit;
+      transition: all 0.3s ease;
+      outline: none;
+    }
+
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(232, 221, 208, 0.4);
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--teal-light);
+      background: rgba(255,255,255,0.09);
+    }
+
+    .form-group select {
+      appearance: none;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%237bbcb4' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 1rem center;
+      padding-right: 2.5rem;
+    }
+
+    .form-group select option {
+      background: var(--teal-deep);
+      color: var(--cream);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+
+    .form-submit {
+      width: 100%;
+      padding: 0.9rem;
+      background: var(--teal-accent);
+      color: var(--white);
+      border: none;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.3s ease;
+      margin-top: 0.5rem;
+    }
+
+    .form-submit:hover {
+      background: var(--teal-light);
+      transform: translateY(-2px);
+    }
+
+    .form-disclaimer {
+      font-size: 0.75rem;
+      color: var(--warm-beige);
+      opacity: 0.6;
+      margin-top: 1rem;
+      line-height: 1.5;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      background: #1a2f2f;
+      padding: 3rem 0 2rem;
+      color: var(--warm-beige);
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .footer-brand svg { width: 28px; height: 28px; }
+
+    .footer-brand-text {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1rem;
+      color: var(--cream);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .footer-links a {
+      color: var(--warm-beige);
+      text-decoration: none;
+      font-size: 0.85rem;
+      opacity: 0.7;
+      transition: opacity 0.3s ease;
+    }
+
+    .footer-links a:hover { opacity: 1; }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(123,188,180,0.1);
+      padding-top: 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .footer-copy {
+      font-size: 0.78rem;
+      opacity: 0.5;
+    }
+
+    .footer-sebi {
+      font-size: 0.75rem;
+      opacity: 0.5;
+      text-align: right;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; gap: 3rem; }
+      .hero-stats { grid-template-columns: repeat(2, 1fr); }
+      .macro-grid { grid-template-columns: repeat(2, 1fr); }
+      .thesis-visual { grid-template-columns: 1fr; gap: 1.5rem; }
+      .thesis-connector { display: none; }
+      .process-steps { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+      .process-steps::before { display: none; }
+      .team-grid { grid-template-columns: repeat(3, 1fr); }
+      .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 4.5rem 0; }
+      .nav-links { display: none; }
+      .hamburger { display: block; }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+        top: 72px;
+        left: 0; right: 0;
+        background: rgba(45, 74, 74, 0.98);
+        padding: 1.5rem 2rem;
+        border-top: 1px solid rgba(123,188,180,0.1);
+        gap: 0.5rem;
+      }
+
+      .nav-links.open a {
+        display: block;
+        padding: 0.75rem 1rem;
+      }
+
+      .hero-content { padding: 7rem 1.5rem 4rem; }
+      .hero-left h1 { font-size: 2.4rem; }
+      .hero-stats { grid-template-columns: 1fr 1fr; gap: 1rem; }
+      .hero-ctas { flex-direction: column; }
+      .stat-card { padding: 1.5rem 1rem; }
+      .stat-value { font-size: 1.75rem; }
+      .macro-grid { grid-template-columns: 1fr; }
+      .process-steps { grid-template-columns: repeat(2, 1fr); }
+      .value-grid { grid-template-columns: 1fr; }
+      .exits-grid { grid-template-columns: 1fr; }
+      .team-grid { grid-template-columns: repeat(2, 1fr); }
+      .why-grid { grid-template-columns: 1fr; }
+      .terms-grid { grid-template-columns: 1fr; }
+      .term-item:nth-child(odd) { border-right: none; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+      .footer-bottom { flex-direction: column; gap: 0.5rem; text-align: center; }
+      .footer-links { flex-wrap: wrap; gap: 1rem; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-left h1 { font-size: 2rem; }
+      .team-grid { grid-template-columns: 1fr; max-width: 320px; margin-left: auto; margin-right: auto; }
+      .portfolio-table { font-size: 0.85rem; }
+      .portfolio-table th, .portfolio-table td { padding: 0.75rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo" aria-label="Nandan Sproutlane Fund — Home">
+      <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M8 4L20 4L14 14H26L12 32L16 18H4L8 4Z" fill="#7bbcb4"/>
+        <path d="M18 8L26 8L22 16H30L20 28L23 18H15L18 8Z" fill="#d4c4b0" opacity="0.6"/>
+      </svg>
+      <span class="nav-logo-text">NandanSproutlane</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#opportunity">Opportunity</a></li>
+      <li><a href="#thesis">Strategy</a></li>
+      <li><a href="#team">Team</a></li>
+      <li><a href="#terms">Fund Terms</a></li>
+      <li><a href="#contact" class="nav-cta">Get in Touch</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <div class="hero-content">
+    <div class="hero-left">
+      <div class="hero-badge">Category II AIF &middot; 2026–2033</div>
+      <h1>Nandan <span>Sproutlane Fund</span></h1>
+      <p class="hero-tagline">Backing capital-efficient emerging growth enterprises. Investing at the inflection point where proven fundamentals meet untapped growth potential.</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">Express Interest →</a>
+        <a href="#thesis" class="btn-secondary">Our Strategy</a>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-stats">
+        <div class="stat-card">
+          <div class="stat-value">₹200 Cr</div>
+          <div class="stat-label">Fund Size</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">7+2 Yr</div>
+          <div class="stat-label">Fund Tenure</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">>30%</div>
+          <div class="stat-label">Target IRR</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value">15–25</div>
+          <div class="stat-label">Investments</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OPPORTUNITY ===== -->
+<section id="opportunity">
+  <div class="container">
+    <div class="section-label reveal">Section 1</div>
+    <h2 class="section-title reveal">Where Is the Opportunity?</h2>
+    <p class="section-subtitle reveal">India is at an inflection point of growth — with scale, velocity, and maturity converging on capital.</p>
+
+    <div class="macro-grid">
+      <div class="macro-card reveal">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 17l4-8 4 4 5-10"/></svg>
+        </div>
+        <h3>Scale + Stability</h3>
+        <p>At <span class="macro-stat">6.3–6.9% real GDP growth</span>, India is the fastest-growing major economy with moderate inflation and US$1.05 trillion cumulative FDI inflows.</p>
+      </div>
+      <div class="macro-card reveal reveal-delay-1">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+        </div>
+        <h3>Digital Rails</h3>
+        <p>Over <span class="macro-stat">970 million internet users</span> with Tier-2/3 towns driving 60% of new e-commerce. UPI processed 20B transactions in a single month.</p>
+      </div>
+      <div class="macro-card reveal reveal-delay-2">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Policy Reform + Tailwinds</h3>
+        <p>GST, lower corporate tax, and ease-of-doing-business improvements (<span class="macro-stat">142 → 63</span>) have transformed India's regulatory landscape.</p>
+      </div>
+      <div class="macro-card reveal">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+        </div>
+        <h3>Demographics + Consumption</h3>
+        <p>Population of <span class="macro-stat">1.428 billion</span> with a median age of 29.5 years, adding 10 million new workers annually, fueling consumption growth.</p>
+      </div>
+      <div class="macro-card reveal reveal-delay-1">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 20V10"/><path d="M12 20V4"/><path d="M6 20v-6"/></svg>
+        </div>
+        <h3>Enterprise Revolution</h3>
+        <p>SME IPO fundraising surged from ₹159 crore in 2020 to <span class="macro-stat">₹6,819 crore in 2025</span> — a 40x increase providing credible exit avenues.</p>
+      </div>
+      <div class="macro-card reveal reveal-delay-2">
+        <div class="macro-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3>Startup + SaaS Ecosystem</h3>
+        <p>With <span class="macro-stat">159,000+ DPIIT-recognized startups</span>, 73 unicorns, and 150+ pipeline "Gazelles" — India is the 3rd largest startup hub globally.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== DUAL ENGINE / THESIS ===== -->
+<section id="thesis">
+  <div class="container thesis-content">
+    <div class="section-label reveal" style="color:var(--teal-light)"><span style="background:var(--teal-light)" class="section-label">&nbsp;</span></div>
+    <h2 class="section-title light reveal">Dual-Engine Portfolio</h2>
+    <p class="section-subtitle light reveal">Venture scale meets enterprise stability — exposure to high-growth ventures and IPO-bound companies, balancing risk with asymmetric upside.</p>
+
+    <div class="thesis-visual">
+      <div class="engine-card reveal">
+        <div class="engine-tag">Engine 1 — VC</div>
+        <h3>High Growth Ventures</h3>
+        <ul>
+          <li>Past idea risk: product live, paying customers, proven execution</li>
+          <li>Scale-up stage: capital accelerates growth and operations</li>
+          <li>Attractive valuations: capture 10x–15x upside with lower failure risk</li>
+          <li>Clear exits via Series C/D or strategic acquisition</li>
+        </ul>
+      </div>
+      <div class="thesis-connector">
+        <div class="thesis-connector-line">
+          <div class="thesis-connector-dot">+</div>
+        </div>
+      </div>
+      <div class="engine-card reveal reveal-delay-2">
+        <div class="engine-tag">Engine 2 — PE</div>
+        <h3>IPO-Bound Enterprises</h3>
+        <ul>
+          <li>Growth-stage: steady revenues and defensible business models</li>
+          <li>Faster, predictable liquidity: IPO-ready in 2–3 years</li>
+          <li>Breakout moment: disproportionate valuation gains</li>
+          <li>Velocity of capital: multiple investment cycles</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO CONSTRUCTION ===== -->
+<section id="portfolio">
+  <div class="container">
+    <div class="section-label reveal">Portfolio Construction</div>
+    <h2 class="section-title reveal">A Portfolio Built on Two Paths to Value</h2>
+    <p class="section-subtitle reveal">Disciplined allocation across ventures and enterprises with meaningful ownership and follow-on reserves.</p>
+
+    <table class="portfolio-table reveal" role="table" aria-label="Portfolio construction details">
+      <thead>
+        <tr>
+          <th scope="col">Parameter</th>
+          <th scope="col">Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td class="row-label">Investment Thesis</td><td>Ready-to-scale MVP with traction and improving unit economics</td></tr>
+        <tr><td class="row-label">Venture Path</td><td>10–15 startups at INR 7–15 Cr average cheque size</td></tr>
+        <tr><td class="row-label">IPO-Bound Path</td><td>10–12 enterprises at INR 10–15 Cr cheque size</td></tr>
+        <tr><td class="row-label">Ownership Target</td><td>7–12%+ equity positions</td></tr>
+        <tr><td class="row-label">Reserves</td><td>20% of fund reserved for follow-on</td></tr>
+        <tr><td class="row-label">Exit Philosophy</td><td>Series D, IPO, or larger PE investments</td></tr>
+        <tr><td class="row-label">Standing</td><td>Lead / co-investor, preferably with Board representation</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<!-- ===== EXECUTION ===== -->
+<section id="execution">
+  <div class="container">
+    <div class="section-label reveal">Executing with Precision</div>
+    <h2 class="section-title reveal">Investment Cycle Framework</h2>
+    <p class="section-subtitle reveal">Each investment is backed by a clear exit roadmap and rigorous risk-mitigation practices, ensuring consistency and resilience of returns.</p>
+
+    <div class="process-steps">
+      <div class="step reveal">
+        <div class="step-number">1</div>
+        <h3>Sourcing</h3>
+        <p>Patent mapping, university partnerships, talent mapping, and predictive market analysis for differentiated deal flow.</p>
+      </div>
+      <div class="step reveal reveal-delay-1">
+        <div class="step-number">2</div>
+        <h3>Screening</h3>
+        <p>Evaluate founder quality, market traction, sector fit, and unit economics through IC feedback loops.</p>
+      </div>
+      <div class="step reveal reveal-delay-2">
+        <div class="step-number">3</div>
+        <h3>Due Diligence</h3>
+        <p>Comprehensive legal, financial, and technical diligence with third-party validation.</p>
+      </div>
+      <div class="step reveal reveal-delay-3">
+        <div class="step-number">4</div>
+        <h3>Filings</h3>
+        <p>SHA, SSA execution, regulatory filings, and capital disbursement.</p>
+      </div>
+      <div class="step reveal reveal-delay-4">
+        <div class="step-number">5</div>
+        <h3>Value Creation</h3>
+        <p>Hands-on post-investment support: tech, talent, GTM, finance, and fundraising.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== VALUE CREATION ===== -->
+<section id="value">
+  <div class="container">
+    <div class="section-label reveal" style="color:var(--teal-light)">Post-Investment</div>
+    <h2 class="section-title light reveal">Active Value Creation</h2>
+    <p class="section-subtitle light reveal">We build a cohort of industry leaders to drive interactions, while leveraging economies of scale to strengthen portfolio companies.</p>
+
+    <div class="value-grid">
+      <div class="value-section-label reveal">Technical &amp; Operational Expertise</div>
+      <div class="value-card reveal">
+        <h3>Operational Support</h3>
+        <p>Hiring talent, MIS overhaul, and tech scale-up to ensure product readiness.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-1">
+        <h3>Sales &amp; Marketing</h3>
+        <p>Go-to-market strategy, branding, and channel partnerships for acceleration.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <h3>Strategy &amp; Finance</h3>
+        <p>Capital efficiency and benchmarking for exit preparedness from Day 1.</p>
+      </div>
+
+      <div class="value-section-label reveal">Access &amp; Networks</div>
+      <div class="value-card reveal">
+        <h3>Market Expansion</h3>
+        <p>Access to mentors and partners for global scaling and new market entry.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-1">
+        <h3>Investor Networks</h3>
+        <p>Introduction to follow-on VCs and SME IPO partnerships with bankers.</p>
+      </div>
+      <div class="value-card reveal reveal-delay-2">
+        <h3>Community &amp; Ecosystem</h3>
+        <p>Connectivity to a curated network of operators, CXOs, and advisors.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXIT PATHWAYS ===== -->
+<section id="exits">
+  <div class="container">
+    <div class="section-label reveal">Exit Pathways</div>
+    <h2 class="section-title reveal">Planned from Day 1</h2>
+    <p class="section-subtitle reveal">Every investment is evaluated with a defined exit roadmap — ensuring liquidity and alignment with fund timelines.</p>
+
+    <div class="exits-grid">
+      <div class="exit-card reveal">
+        <h3>Fund Exit from Investment</h3>
+        <p>Structured exits via M&amp;A, SME IPOs, and strategic sales. High-growth ventures target Series C/D exit or acquisition. IPO-bound companies aim for larger PE buyouts or SME IPOs within 2–3 years, with potential graduation to the main board.</p>
+      </div>
+      <div class="exit-card reveal reveal-delay-1">
+        <h3>LP Exit from Fund</h3>
+        <p>We solve LP liquidity challenges through GP-led continuation funds and a family-office network — delivering real, reliable liquidity instead of illiquid shares at maturity. Predictable exits for our limited partners.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TEAM ===== -->
+<section id="team">
+  <div class="container">
+    <div class="section-label reveal">Battle-Tested Team</div>
+    <h2 class="section-title reveal">Meet the General Partners</h2>
+    <p class="section-subtitle reveal">Our team's biggest strength lies in complementary expertise across domains — from seed through IPO and beyond.</p>
+
+    <div class="team-grid">
+      <!-- Sidharth -->
+      <div class="team-card reveal">
+        <div class="team-photo">
+          <img class="team-image" src="image/Sidharth.png" alt="Sidharth">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Sidharth</div>
+          <div class="team-superpower">Multi-Stage Financing &amp; Extensive Network</div>
+          <div class="team-role">Ex-MD &amp; CEO, SBM Bank India &middot; Ex-Axis Bank &middot; 30 yrs</div>
+          <button class="team-expand-btn" onclick="openModal('sidharth')">View full bio →</button>
+        </div>
+      </div>
+
+      <!-- Deepak -->
+      <div class="team-card reveal reveal-delay-1">
+        <div class="team-photo">
+          <img class="team-image" src="image/Deepak.png" alt="Deepak">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Deepak</div>
+          <div class="team-superpower">Deal Sourcing, Risk Management &amp; Holistic Approach</div>
+          <div class="team-role">Jindagi Live Angel Fund &middot; dealplexus &middot; Ex-GE Capital &middot; 30 yrs</div>
+          <button class="team-expand-btn" onclick="openModal('deepak')">View full bio →</button>
+        </div>
+      </div>
+
+      <!-- Avantika -->
+      <div class="team-card reveal reveal-delay-2">
+        <div class="team-photo">
+          <img class="team-image" src="image/Avantika.png" alt="Harsh">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Avantika</div>
+          <div class="team-superpower">Ecosystem Builder &amp; Strategic Exit Planning</div>
+          <div class="team-role">Anay Ventures &middot; Ex-She Capital &middot; Artha Venture Fund</div>
+          <button class="team-expand-btn" onclick="openModal('avantika')">View full bio →</button>
+        </div>
+      </div>
+
+      <!-- Harsh -->
+      <div class="team-card reveal reveal-delay-3">
+        <div class="team-photo">
+          <img class="team-image" src="image/Harsh.png" alt="Harsh">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Harsh</div>
+          <div class="team-superpower">Early-Stage Pattern Recognition &amp; Scaling Expertise</div>
+          <div class="team-role">Operator-Turned-Investor &middot; Ex-Amazon &middot; 10 yrs</div>
+          <button class="team-expand-btn" onclick="openModal('harsh')">View full bio →</button>
+        </div>
+      </div>
+
+      <!-- Rajat -->
+      <div class="team-card reveal reveal-delay-4">
+        <div class="team-photo">
+          <img class="team-image" src="image/Rajat.png" alt="Rajat">
+        </div>
+        <div class="team-info">
+          <div class="team-name">Rajat</div>
+          <div class="team-superpower">Diligence, Operational Structuring &amp; Discipline</div>
+          <div class="team-role">Ex-McKinsey, Snapdeal, Cardekho &middot; 25 yrs</div>
+          <button class="team-expand-btn" onclick="openModal('rajat')">View full bio →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Team Modals -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalContent">
+    <button class="modal-close" onclick="closeModal()" aria-label="Close">&times;</button>
+    <h2 id="modalTitle"></h2>
+    <p class="modal-title-line" id="modalSubtitle"></p>
+    <ul id="modalBio"></ul>
+  </div>
+</div>
+
+<!-- ===== WHY US ===== -->
+<section id="why">
+  <div class="container">
+    <div class="section-label reveal">The Edge</div>
+    <h2 class="section-title reveal">Why This Team Wins</h2>
+    <p class="section-subtitle reveal">Right model, right cycle, and right people.</p>
+
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <h3>Complementary Superpowers</h3>
+        <p>Each partner contributes distinct strengths across capital structuring, operations, networks, and exits.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <h3>Consistent Performance</h3>
+        <p>Existing angel fund (45%+ IRR), credit fund (20%+ IRR). Three companies on path to 10x returns.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <h3>Skin in the Game</h3>
+        <p>Significant GP commitment ensures full alignment with LP outcomes.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-3">
+        <h3>Demonstrated Exits</h3>
+        <p>Multiple successful exits including Smartworks (IPO), Clovia (3x, acquired by Reliance), and True Credit.</p>
+      </div>
+      <div class="why-card reveal">
+        <h3>Full Lifecycle Expertise</h3>
+        <p>Experience spanning family offices, angel funds, hybrid debt/equity, consulting, and institutional investing.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <h3>Founder Guidance</h3>
+        <p>Hands-on support from seed through IPO and beyond — a balanced, experienced team with redundancy across functions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FUND TERMS ===== -->
+<section id="terms">
+  <div class="container">
+    <div class="section-label reveal">Fund Economics</div>
+    <h2 class="section-title reveal">Fund Terms</h2>
+    <p class="section-subtitle reveal">Transparent, LP-aligned economics with meaningful GP co-investment.</p>
+
+    <div class="terms-grid reveal">
+      <div class="term-item"><span class="term-label">Trust Name</span><span class="term-value">Nandan Sproutlane</span></div>
+      <div class="term-item"><span class="term-label">Fund Name</span><span class="term-value">Nandan Sproutlane Fund I</span></div>
+      <div class="term-item"><span class="term-label">Fund Category</span><span class="term-value">SEBI Cat II AIF (IN/AIF2/25-26/1963)</span></div>
+      <div class="term-item"><span class="term-label">Fund Size</span><span class="term-value">INR 200 Cr (+₹150 Cr Green-shoe)</span></div>
+      <div class="term-item"><span class="term-label">Fund Launch</span><span class="term-value">February 2026</span></div>
+      <div class="term-item"><span class="term-label">Tenure</span><span class="term-value">7 Years (+2 Years)</span></div>
+      <div class="term-item"><span class="term-label">Minimum Investment</span><span class="term-value">INR 1 Crore</span></div>
+      <div class="term-item"><span class="term-label">Distributions</span><span class="term-value">End of tenure — for principal</span></div>
+      <div class="term-item"><span class="term-label">Management Fees</span><span class="term-value">2%</span></div>
+      <div class="term-item"><span class="term-label">Target &amp; Hurdle</span><span class="term-value">IRR 30% &middot; Hurdle XIRR 10%</span></div>
+      <div class="term-item"><span class="term-label">Carry</span><span class="term-value">20% with catch-up (post hurdle)</span></div>
+      <div class="term-item"><span class="term-label">Set-Up &amp; OpEx</span><span class="term-value">0.5% set-up + 0.75% annual (actuals)</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label reveal" style="color:var(--teal-light)">Partnership Opportunity</div>
+    <h2 class="section-title light reveal">Get in Touch</h2>
+    <p class="section-subtitle light reveal">Interested in learning more about Nandan Sproutlane Fund I? Reach out to our team or submit your interest below.</p>
+
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h3>Contact Details</h3>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 4l-10 8L2 4"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            investments@sproutlane.in
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Phone</strong>
+            +91 9871313861
+          </div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Offices</strong>
+            Mumbai &middot; Hyderabad &middot; Gurugram
+          </div>
+        </div>
+
+        <div style="margin-top:2.5rem;">
+          <h3>SEBI Registration</h3>
+          <p style="font-size:0.9rem; color:var(--warm-beige); margin-top:0.5rem; line-height:1.6; opacity:0.8;">
+            Category II Alternative Investment Fund<br>
+            Registration No: IN/AIF2/25-26/1963<br>
+            Investment Manager: Sproutlane Partners LLP
+          </p>
+        </div>
+      </div>
+
+      <div class="lp-form reveal reveal-delay-1">
+        <h3>Express Interest</h3>
+        <p class="form-sub">Share your details and our team will reach out with more information.</p>
+        <form id="lpForm" action="https://formspree.io/f/mbdpyjnr" method="POST"></form>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First Name *</label>
+              <input type="text" id="firstName" name="firstName" placeholder="Your first name" required>
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last Name *</label>
+              <input type="text" id="lastName" name="lastName" placeholder="Your last name" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@company.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX">
+          </div>
+          <div class="form-group">
+            <label for="investorType">Investor Type</label>
+            <select id="investorType" name="investorType">
+              <option value="">Select type</option>
+              <option value="individual">Individual / HNI</option>
+              <option value="family-office">Family Office</option>
+              <option value="institutional">Institutional Investor</option>
+              <option value="corporate">Corporate</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Any specific questions or areas of interest?"></textarea>
+          </div>
+          <button type="submit" class="form-submit">Submit Interest →</button>
+          <p class="form-disclaimer">This form is for expressing interest only and does not constitute an investment commitment. All investments are subject to the terms of the Private Placement Memorandum.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M8 4L20 4L14 14H26L12 32L16 18H4L8 4Z" fill="#7bbcb4"/>
+          <path d="M18 8L26 8L22 16H30L20 28L23 18H15L18 8Z" fill="#d4c4b0" opacity="0.6"/>
+        </svg>
+        <span class="footer-brand-text">NandanSproutlane</span>
+      </div>
+      <div class="footer-links">
+        <a href="#opportunity">Opportunity</a>
+        <a href="#thesis">Strategy</a>
+        <a href="#team">Team</a>
+        <a href="#terms">Fund Terms</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">&copy; 2026 Sproutlane Partners LLP. All rights reserved.</span>
+      <span class="footer-sebi">SEBI Registered Category II AIF &middot; IN/AIF2/25-26/1963</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ===== TEAM BIO DATA =====
+  const bios = {
+    sidharth: {
+      name: 'Sidharth',
+      subtitle: 'Partner | Nandan Fund | Ex-MD & CEO, SBM Bank India | Ex-Axis Bank | 30 years experience',
+      points: [
+        "Former MD & CEO of SBM Bank India: pioneered India's first Bank-as-a-Service model, expanding balance sheet 7x (₹15B → ₹100B) and achieving profitability within five years.",
+        "Led strategic fintech partnerships in payments, cards, and transaction banking, establishing SBM as a digital-first universal bank.",
+        "17 years at Axis Bank in key leadership roles across Corporate & Institutional Banking, Treasury, and Capital Markets, managing exposures exceeding ₹3 trillion.",
+        "Started career at IFCI focusing on project finance, corporate restructuring, and infrastructure lending.",
+        "Advisory board member for institutions like NSE Clearing Ltd and Swift India, offering extensive regulatory and market insights."
+      ]
+    },
+    deepak: {
+      name: 'Deepak',
+      subtitle: 'Partner | Nandan Fund | Jindagi Live Angel Fund | dealplexus | Ex-GE Capital & IFCI | 30 years experience',
+      points: [
+        "Delivered 45%+ IRR across portfolio; scaled syndicate into SEBI-registered CAT I Angel Fund with a thesis-driven strategy.",
+        "Portfolio: ZillOut, Bioveda Agro Ventures, Drone Anatomy, TuteDude — all secured strong follow-on funding and valuation growth.",
+        "At GE Capital & IFCI: Led ₹50 Cr+ P&L upsides, ₹120 Cr cost reductions, and resolved ₹2,000 Cr NPAs.",
+        "Built cross-portfolio synergies and strategic partnerships in defense, agri-tech, edtech, and SaaS, driving scalable growth.",
+        "Building a diversified ecosystem from angel to pre-SME IPO, leveraging strong networks with merchant bankers and funds."
+      ]
+    },
+    avantika: {
+      name: 'Avantika',
+      subtitle: 'Partner | Anay Ventures (Mandhani Family Office) | Early-Stage & Family Office Investor',
+      points: [
+        "Lead at Anay Ventures, investing in logistics, D2C, health tech, mobility, SaaS, and deep tech.",
+        "Former partner at She Capital; investor with Artha Venture Fund and Venture Catalysts; successful exits include Clovia (3x, acquired by Reliance) and Smartworks (IPO).",
+        "Operational expertise from managing family's solar energy portfolio in capital-intensive sectors.",
+        "1.71x MOIC, 48.96% IRR since June 2023.",
+        "Focus: Supporting mission-driven founders in logistics, consumer, retail, tech, and financial services.",
+        "Education: M.A. International Relations (University of Exeter) | M.Sc. International Business (Queen Mary University of London)."
+      ]
+    },
+    harsh: {
+      name: 'Harsh',
+      subtitle: 'Partner | Operator-Turned-Investor | Ex-Amazon | Supply Chain & Scaling Expert',
+      points: [
+        "Nearly 10 years at Amazon driving product, program, and supply chain innovation across 3 countries.",
+        "Led investments into future staffing strategies, building flexible products, increasing flexibility from 0 to 65,000 employees across North America.",
+        "Scaled operations from 65 to 278 warehouses; optimized $300M in wage costs.",
+        "Delivered two Board-level objectives from red to green via data-driven strategies.",
+        "Specializes in early-stage supply chain, consumer marketplaces, and tech platforms addressing complex operational challenges.",
+        "Education: B.Com. McGill University | M.Sc. International Business, Ivey Business School."
+      ]
+    },
+    rajat: {
+      name: 'Rajat',
+      subtitle: 'Partner | Nandan Fund | Ex-McKinsey, Snapdeal, Cardekho, Star TV | 25 years experience',
+      points: [
+        "Managing Partner at Nandan Fund (Cat II); formerly Senior Partner at RevX Capital, leading investments and risk governance.",
+        "Ex-CEO Digital, Arvind Fashions, and COO ABP Digital: doubled user base to 30M+ monthly, reduced marketing costs by 70% via data-driven personalization.",
+        "Ex-CEO Used Car Gaadi business, Cardekho: enhanced unit economics, GSV, and operational efficiency; innovated home inspection models reshaping auto retail.",
+        "Other leadership and consulting roles: Snapdeal, Star TV, Arthur Andersen/EY, and McKinsey (NY) — advised on M&A, valuations, growth strategies in financial services, media, FMCG."
+      ]
+    }
+  };
+
+  function openModal(key) {
+    const data = bios[key];
+    if (!data) return;
+    document.getElementById('modalTitle').textContent = data.name;
+    document.getElementById('modalSubtitle').textContent = data.subtitle;
+    const bioList = document.getElementById('modalBio');
+    bioList.innerHTML = data.points.map(p => `<li>${p}</li>`).join('');
+    document.getElementById('modalOverlay').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal() {
+    document.getElementById('modalOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.getElementById('modalOverlay').addEventListener('click', function(e) {
+    if (e.target === this) closeModal();
+  });
+
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') closeModal();
+  });
+
+  // ===== FORM HANDLER =====
+  function handleFormSubmit(e) {
+    // Formspree handles submission now
+    const btn = e.target.querySelector('.form-submit');
+    btn.textContent = 'Submitting...';
+    btn.disabled = true;
+  }
+  // ===== SCROLL REVEAL =====
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+  // ===== NAV SCROLL =====
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+  });
+
+  // ===== HAMBURGER =====
+  document.getElementById('hamburger').addEventListener('click', function() {
+    const nav = document.getElementById('navLinks');
+    nav.classList.toggle('open');
+    this.setAttribute('aria-expanded', nav.classList.contains('open'));
+  });
+
+  // Close mobile nav on link click
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('open');
+      document.getElementById('hamburger').setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+
+</body>
+</html>
